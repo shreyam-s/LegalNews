@@ -14,7 +14,7 @@ const NewsItem = (props) => {
         style={{ height: "200px", objectFit: "cover" }}
         onError={(e) => {
           e.target.onerror = null;
-          e.target.src = fallbackImage; // if image fails, use fallback
+          e.target.src = fallbackImage;
         }}
       />
       <div className="card-body d-flex flex-column">
